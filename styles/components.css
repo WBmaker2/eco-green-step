@@ -1,0 +1,356 @@
+.primary-button,
+.secondary-button,
+.quiet-button,
+.text-button {
+  border: 0;
+  font-weight: 900;
+  transition: transform 140ms ease, background 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.primary-button,
+.secondary-button {
+  min-height: 49px;
+  padding: 0 18px;
+  border-radius: 12px;
+}
+
+.primary-button {
+  background: var(--leaf);
+  color: #fff;
+}
+
+.primary-button:hover {
+  background: var(--leaf-dark);
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--leaf-dark);
+}
+
+.secondary-button:hover,
+.quiet-button:hover {
+  border-color: var(--leaf);
+  background: var(--leaf-soft);
+}
+
+.quiet-button {
+  min-height: 36px;
+  padding: 0 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--leaf-dark);
+  font-size: 12px;
+}
+
+.text-button {
+  padding: 4px 0;
+  background: transparent;
+  color: var(--leaf);
+  font-size: 12px;
+}
+
+.text-button:hover {
+  color: var(--leaf-dark);
+  text-decoration: underline;
+}
+
+.text-button.danger {
+  color: var(--danger);
+}
+
+.button-icon {
+  margin-left: 5px;
+}
+
+.field-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 7px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.field-unit {
+  color: var(--leaf);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.control-input,
+.long-input,
+.short-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fffefa;
+  color: var(--ink);
+}
+
+.long-input {
+  min-height: 122px;
+  padding: 12px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.short-input {
+  min-width: 220px;
+}
+
+.input-hint,
+.field-hint {
+  color: var(--ink-faint);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.field-hint {
+  margin-top: 7px;
+}
+
+.prediction-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.3fr);
+  gap: 20px;
+}
+
+.prompt-box {
+  padding: 20px;
+  border-left: 4px solid var(--leaf);
+  background: var(--leaf-soft);
+}
+
+.prompt-box strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 23px;
+  line-height: 1.2;
+}
+
+.prompt-box p {
+  margin-top: 10px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.form-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.activity-list {
+  display: grid;
+  gap: 12px;
+}
+
+.activity-row {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) minmax(190px, 0.55fr);
+  gap: 16px;
+  align-items: start;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--activity-color);
+  background: rgba(255, 255, 255, 0.56);
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.activity-row:hover {
+  background: #fffefa;
+  transform: translateY(-1px);
+}
+
+.activity-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--activity-color) 16%, white);
+  font-size: 27px;
+}
+
+.activity-heading {
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.activity-prompt {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.activity-hint {
+  margin-top: 7px;
+  color: var(--ink-faint);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.activity-controls {
+  display: grid;
+  gap: 7px;
+}
+
+.activity-controls .field-label:not(:first-child) {
+  margin-top: 5px;
+}
+
+.comparison-content {
+  min-height: 240px;
+}
+
+.comparison-intro {
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.comparison-metric {
+  display: grid;
+  gap: 5px;
+  padding: 16px;
+  border-top: 3px solid var(--leaf);
+  background: var(--leaf-soft);
+}
+
+.comparison-label,
+.comparison-note {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.comparison-value {
+  color: var(--leaf-dark);
+  font-family: var(--mono);
+  font-size: 27px;
+  font-variant-numeric: tabular-nums;
+}
+
+.comparison-note {
+  line-height: 1.35;
+}
+
+.comparison-list {
+  display: grid;
+  gap: 0;
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.comparison-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.comparison-category {
+  font-weight: 900;
+}
+
+.comparison-value-small {
+  color: var(--ink-soft);
+  text-align: right;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.choice-card {
+  position: relative;
+}
+
+.choice-card input {
+  position: absolute;
+  opacity: 0;
+}
+
+.choice-card label {
+  display: grid;
+  min-height: 100%;
+  padding: 15px;
+  border: 1px solid var(--line-strong);
+  background: #fffefa;
+  color: var(--ink-soft);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
+}
+
+.choice-card input:checked + label {
+  border-color: var(--leaf);
+  background: var(--leaf-soft);
+  color: var(--leaf-dark);
+  box-shadow: inset 0 0 0 2px var(--leaf);
+}
+
+.reflection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.reflection-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.final-check {
+  padding: 14px 16px;
+  border: 1px dashed var(--line-strong);
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.validation-message {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: 1px solid #e3b1a9;
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.validation-message::before {
+  content: "!";
+  display: inline-grid;
+  width: 20px;
+  height: 20px;
+  margin-right: 7px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--danger);
+  color: #fff;
+  font-weight: 900;
+}
+
+.validation-list {
+  margin: 8px 0 0 28px;
+  padding: 0;
+}

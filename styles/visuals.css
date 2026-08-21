@@ -1,0 +1,127 @@
+.insight-body {
+  display: grid;
+  gap: 16px;
+}
+
+.insight-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+
+.insight-stat {
+  padding: 13px;
+  background: var(--paper-deep);
+}
+
+.insight-stat span {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.insight-stat strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--leaf-dark);
+  font-family: var(--mono);
+  font-size: 25px;
+}
+
+.chart-frame {
+  min-width: 0;
+  padding: 12px 0 0;
+  overflow: hidden;
+}
+
+.chart-frame svg {
+  display: block;
+  width: 100%;
+  min-width: 520px;
+  height: auto;
+  overflow: visible;
+}
+
+.chart-note,
+.period-note,
+.condition-note {
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.chart-note {
+  margin-top: 10px;
+}
+
+.chart-track {
+  fill: #edf1e9;
+}
+
+.chart-grid,
+.chart-tick {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.chart-label,
+.chart-value {
+  fill: var(--ink);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.chart-axis-label {
+  fill: var(--ink-soft);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.chart-bar,
+.chart-line,
+.chart-point {
+  transition: opacity 180ms ease;
+}
+
+.chart-line {
+  fill: none;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.chart-line-primary,
+.chart-point-primary {
+  stroke: var(--leaf);
+  fill: var(--leaf);
+}
+
+.chart-line-secondary,
+.chart-point-secondary {
+  stroke: #d58c2a;
+  fill: #d58c2a;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border-radius: 50%;
+  background: var(--leaf);
+}
+
+.legend-dot.secondary {
+  background: #d58c2a;
+}

@@ -1,0 +1,7 @@
+{
+  "name": "greenstep-observation-diary",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
